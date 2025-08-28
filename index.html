@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DentalCare Plus - Modern dentistry with compassionate care. Book your appointment today." />
+    <title>DentalCare Plus — Your Smile, Our Priority</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav">
+        <a class="logo" href="#top" aria-label="DentalCare Plus home">
+          <i class="fa-solid fa-tooth"></i>
+          <span>DentalCare<span class="accent">Plus</span></span>
+        </a>
+
+        <nav class="navbar" id="navbar" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#about">About Us</a>
+          <a href="#treatments">Treatments</a>
+          <a href="#doctors">Our Doctors</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-cta">
+          <a class="btn btn-outline" href="tel:+123456789">Call Us</a>
+          <a class="btn btn-primary" href="#appointment">Book Appointment</a>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="home" class="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Gentle care • Modern dentistry</p>
+            <h1>Your Smile,<br />Our Priority</h1>
+            <p class="subhead">
+              Experience exceptional dental care with our team of experienced specialists. From routine checkups to advanced treatments, we personalize care for your smile.
+            </p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#appointment">Book Appointment</a>
+              <a class="btn btn-outline" href="tel:+123456789">Call Us</a>
+            </div>
+            <div class="trust">
+              <div class="trust-item"><i class="fa-solid fa-shield-heart"></i> Pain‑free treatments</div>
+              <div class="trust-item"><i class="fa-solid fa-circle-check"></i> Personalized care plans</div>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img loading="eager" decoding="async" width="1470" height="980" referrerpolicy="no-referrer" src="https://images.pexels.com/photos/4269698/pexels-photo-4269698.jpeg?auto=compress&cs=tinysrgb&w=1470" data-fallback="https://placehold.co/1470x980?text=Dentist+Treating+Patient" alt="Dentist treating a patient in a clinic" />
+          </div>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Clinic statistics">
+        <div class="container stats-grid">
+          <div class="stat">
+            <div class="num" data-count="5000" data-suffix="+">0</div>
+            <div class="label">Happy Patients</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-count="15" data-suffix="+">0</div>
+            <div class="label">Years Experience</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-count="12">0</div>
+            <div class="label">Dental Specialists</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-count="25" data-suffix="+">0</div>
+            <div class="label">Awards</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section services">
+        <div class="container">
+          <h2 class="section-title">Our Dental Services</h2>
+          <p class="section-subtitle">We offer a comprehensive range of treatments for all your dental and health needs.</p>
+
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-icon"><i class="fa-solid fa-stethoscope"></i></div>
+              <h3>General Dentistry</h3>
+              <p>Checkups, cleanings, fillings, and preventative care to keep your smile healthy.</p>
+              <a href="#treatments" class="card-link">Learn more</a>
+            </article>
+
+            <article class="card">
+              <div class="card-icon"><i class="fa-solid fa-face-smile"></i></div>
+              <h3>Cosmetic Dentistry</h3>
+              <p>Whitening, veneers, and bonding treatments to enhance the appearance of your teeth.</p>
+              <a href="#treatments" class="card-link">Learn more</a>
+            </article>
+
+            <article class="card">
+              <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <h3>Dental Implants</h3>
+              <p>Permanent, natural‑looking replacements for missing teeth with guided implant surgery.</p>
+              <a href="#treatments" class="card-link">Learn more</a>
+            </article>
+
+            <article class="card">
+              <div class="card-icon"><i class="fa-solid fa-tooth"></i></div>
+              <h3>Orthodontics</h3>
+              <p>Braces and clear aligners to straighten teeth comfortably and discreetly.</p>
+              <a href="#treatments" class="card-link">Learn more</a>
+            </article>
+
+            <article class="card">
+              <div class="card-icon"><i class="fa-solid fa-children"></i></div>
+              <h3>Pediatric Dentistry</h3>
+              <p>Gentle, positive dental care for children, focusing on prevention and education.</p>
+              <a href="#treatments" class="card-link">Learn more</a>
+            </article>
+
+            <article class="card">
+              <div class="card-icon"><i class="fa-solid fa-truck-medical"></i></div>
+              <h3>Emergency Dental Care</h3>
+              <p>Same‑day appointments for urgent issues like pain, fractures, or lost fillings.</p>
+              <a href="#treatments" class="card-link">Learn more</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img loading="lazy" decoding="async" width="800" height="600" referrerpolicy="no-referrer" src="https://images.pexels.com/photos/3845808/pexels-photo-3845808.jpeg?auto=compress&cs=tinysrgb&w=800" data-fallback="https://placehold.co/800x600?text=Clinic+Interior" alt="Modern dental clinic interior" />
+          </div>
+          <div class="about-content">
+            <h2>About DentalCare Plus</h2>
+            <p>
+              For over 15 years, DentalCare Plus has been providing exceptional dental care in a warm and welcoming environment. Our focus is to deliver pain‑free treatments with excellent results using the latest technology.
+            </p>
+            <ul class="checks">
+              <li><i class="fa-solid fa-circle-check"></i> Compassionate dentists and hygienists</li>
+              <li><i class="fa-solid fa-circle-check"></i> Digital X‑rays and 3D scanning</li>
+              <li><i class="fa-solid fa-circle-check"></i> Transparent pricing and flexible plans</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-primary" href="#appointment">Learn More About Us</a>
+              <a class="btn btn-ghost" href="#contact">Free Consultation</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section testimonials">
+        <div class="container">
+          <h2 class="section-title">What Our Patients Say</h2>
+          <p class="section-subtitle">Hear how our patients achieved healthy, confident smiles at DentalCare Plus.</p>
+
+          <div class="testimonial-grid">
+            <article class="tcard">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p>Wonderful clinic! The team is caring and professional. My cleaning was painless and thorough. Highly recommend.</p>
+              <div class="person">
+                <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" data-fallback="https://placehold.co/80x80?text=Patient" alt="Patient headshot" />
+                <div><strong>Sarah K.</strong><span>Routine Cleaning</span></div>
+              </div>
+            </article>
+
+            <article class="tcard">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p>The whitening results were amazing and fast. I finally love my smile in photos again!</p>
+              <div class="person">
+                <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=200&auto=format&fit=crop" data-fallback="https://placehold.co/80x80?text=Patient" alt="Patient headshot" />
+                <div><strong>Daniel M.</strong><span>Cosmetic Whitening</span></div>
+              </div>
+            </article>
+
+            <article class="tcard">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p>Had an emergency toothache and they saw me the same day. Pain relief was immediate. Thank you!</p>
+              <div class="person">
+                <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?q=80&w=200&auto=format&fit=crop" data-fallback="https://placehold.co/80x80?text=Patient" alt="Patient headshot" />
+                <div><strong>Maria P.</strong><span>Emergency Visit</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="doctors" class="section team">
+        <div class="container">
+          <h2 class="section-title">Meet Our Dental Team</h2>
+          <p class="section-subtitle">Our experienced dentists, doctors, and specialists bring the highest quality care to your smile.</p>
+
+          <div class="doctor-grid">
+            <article class="doctor-card">
+              <img loading="lazy" decoding="async" class="avatar" src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=400&auto=format&fit=crop" data-fallback="https://placehold.co/600x400?text=Dentist" alt="Portrait of dentist" />
+              <h3>Dr. Michael Johnson</h3>
+              <p class="meta">Prosthodontist • 12 years experience</p>
+              <p class="muted">Restorative treatments, crowns, bridges, and implant‑supported dentures.</p>
+              <div class="social-mini">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </article>
+
+            <article class="doctor-card">
+              <img loading="lazy" decoding="async" class="avatar" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=400&auto=format&fit=crop" data-fallback="https://placehold.co/600x400?text=Dentist" alt="Portrait of dentist" />
+              <h3>Dr. Sarah Garcia</h3>
+              <p class="meta">Orthodontist • 9 years experience</p>
+              <p class="muted">Braces, clear aligners, and personalized plans for a comfortable bite.</p>
+              <div class="social-mini">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </article>
+
+            <article class="doctor-card">
+              <img loading="lazy" decoding="async" class="avatar" src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?q=80&w=400&auto=format&fit=crop" data-fallback="https://placehold.co/600x400?text=Dentist" alt="Portrait of dentist" />
+              <h3>Dr. David Chen</h3>
+              <p class="meta">Oral Surgeon • 15 years experience</p>
+              <p class="muted">Implants, extractions, and advanced surgical care with gentle approach.</p>
+              <div class="social-mini">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="appointment" class="section appointment">
+        <div id="contact" aria-hidden="true"></div>
+        <div class="container appointment-grid">
+          <aside class="info-card">
+            <h3>Book Your Appointment</h3>
+            <p class="muted">We care about your time. Enjoy honest consultation, flexible scheduling, and gentle treatment.</p>
+            <ul class="details">
+              <li><i class="fa-solid fa-phone"></i> +1 (234) 567‑89</li>
+              <li><i class="fa-solid fa-envelope"></i> hello@dentalcareplus.com</li>
+              <li><i class="fa-solid fa-clock"></i> Mon–Sat: 9:00 AM – 7:00 PM</li>
+              <li><i class="fa-solid fa-location-dot"></i> 123 Smile Street, Clayton, ST 12345</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-primary" href="tel:+123456789">Call Clinic</a>
+              <a class="btn btn-outline" href="#contact">Email Us</a>
+            </div>
+          </aside>
+
+          <form id="appointment-form" class="appointment-form" aria-label="Appointment form">
+            <div class="form-row grid-2">
+              <div>
+                <label for="fullName">Full Name</label>
+                <input id="fullName" name="fullName" type="text" placeholder="Jane Doe" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+              </div>
+            </div>
+            <div class="form-row grid-2">
+              <div>
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" placeholder="(555) 123‑4567" required />
+              </div>
+              <div>
+                <label for="date">Appointment Date</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="service">Select Service</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Choose a service</option>
+                <option>Routine Checkup & Cleaning</option>
+                <option>Cosmetic Whitening</option>
+                <option>Veneers</option>
+                <option>Dental Implants</option>
+                <option>Orthodontics (Braces / Aligners)</option>
+                <option>Emergency Visit</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="notes">Message</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Share any details or questions..."></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Request Appointment</button>
+            <p class="form-note">By submitting, you agree to our terms and privacy policy.</p>
+          </form>
+        </div>
+      </section>
+
+      <section id="location" class="section map-section">
+        <div class="container">
+          <h2 class="section-title">Visit Our Dental Clinic</h2>
+          <p class="section-subtitle">We're conveniently located with free parking nearby. Stop by or book your visit from home.</p>
+
+          <figure class="map-figure">
+            <img loading="lazy" decoding="async" class="map" src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=1400&auto=format&fit=crop" data-fallback="https://placehold.co/1200x400?text=Map+Preview" alt="Map preview with clinic location" />
+            <figcaption class="pin" aria-label="Clinic pin"><i class="fa-solid fa-location-dot"></i></figcaption>
+          </figure>
+
+          <div class="loc-grid">
+            <div class="loc-card">
+              <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+              <h4>Our Location</h4>
+              <p>123 Smile Street, Clayton, ST 12345</p>
+              <small>Free parking • Bus stop 2 min</small>
+            </div>
+            <div class="loc-card">
+              <div class="icon"><i class="fa-solid fa-clock"></i></div>
+              <h4>Opening Hours</h4>
+              <p>Mon–Sat: 9:00 AM – 7:00 PM</p>
+              <small>Emergency hours available</small>
+            </div>
+            <div class="loc-card">
+              <div class="icon"><i class="fa-solid fa-phone"></i></div>
+              <h4>Contact Info</h4>
+              <p>+1 (234) 567‑89</p>
+              <small>hello@dentalcareplus.com</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section faq">
+        <div class="container">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Find answers to the most commonly asked questions about our services, insurance, and appointments.</p>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>How often should I visit the dentist?</summary>
+              <p>Most patients should schedule a checkup and professional cleaning every six months. We’ll personalize your plan based on your oral‑health needs.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What should I do ahead of my first visit?</summary>
+              <p>Arrive 10 minutes early, bring your photo ID and insurance card (if applicable), and complete our health questionnaire. We’ll handle the rest.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do you accept dental insurance?</summary>
+              <p>Yes. We accept most major providers and can submit claims on your behalf. We also offer flexible payment plans.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What options do you have for teeth whitening?</summary>
+              <p>We offer in‑office whitening for fast results and take‑home kits for gradual whitening. Your dentist will help you choose the best option.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container cta-inner">
+          <h3>Ready for a Healthier Smile?</h3>
+          <p>Take the first step today. Schedule your consultation or start by exploring our appointment booking.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#appointment">Book Your Appointment</a>
+            <a class="btn btn-outline" href="#contact">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="f-brand">
+          <a class="logo" href="#top"><i class="fa-solid fa-tooth"></i> DentalCare<span class="accent">Plus</span></a>
+          <p>Exceptional dental care for every age. We combine advanced technology with compassionate service.</p>
+          <div class="social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="f-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#appointment">Appointments</a></li>
+          </ul>
+        </div>
+        <div class="f-contact">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i> 123 Smile Street, Dental City</li>
+            <li><i class="fa-solid fa-phone"></i> +1 (234) 567‑89</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@dentalcareplus.com</li>
+          </ul>
+        </div>
+        <div class="f-newsletter">
+          <h4>Newsletter</h4>
+          <p>Get oral‑care tips and clinic updates.</p>
+          <form class="newsletter" aria-label="Subscribe to newsletter">
+            <input type="email" placeholder="Your email" aria-label="Email address" />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> DentalCare Plus. All rights reserved.</div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+  </html>
+
+
